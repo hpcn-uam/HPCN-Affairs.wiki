@@ -1,6 +1,8 @@
-If you can't load Chipscope on Ubuntu edit the bash file located in:
+If you can't load Chipscope on Ubuntu edit the bash files located in:
 
 `/opt/Xilinx/1x.x/ISE_DS/ISE/bin/lin64/unwrapped/analyzer`
+
+`/opt/Xilinx/1x.x/ISE_DS/ISE/bin/lin64/unwrapped/inserter`
 
 (or equivalent Xilinx installation path).
 
